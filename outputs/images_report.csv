@@ -1,0 +1,2 @@
+file,detected,output,yaw,pitch,frontal
+data\images\test_face.png,True,test_face_png,0.6462066807152882,14.907362451490101,True
