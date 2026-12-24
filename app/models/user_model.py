@@ -20,7 +20,9 @@ class UserModel(SQLModel, table=True):
         )
     )
 
-    username: str
+    username: str = Field(
+        nullable=False,
+    )
 
     email: str = Field(
         index=True,
@@ -28,7 +30,9 @@ class UserModel(SQLModel, table=True):
         nullable=False,
     )
 
-    hashed_password: str
+    hashed_password: str = Field(
+        nullable=False,
+    )
 
     is_verified: bool = Field(
         default=False,
@@ -56,5 +60,6 @@ class UserModel(SQLModel, table=True):
         sa_column=Column(
             pg.TIMESTAMP(timezone=True),
             nullable=False,
+            onupdate=lambda: datetime.now(timezone.utc),
         ),
     )

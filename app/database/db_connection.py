@@ -1,27 +1,35 @@
-## Imports
-from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
+
+from sqlalchemy.ext.asyncio import (
+    async_sessionmaker,
+    create_async_engine,
+)
+
 from sqlmodel import SQLModel
+
 from ..models.user_model import UserModel
 from ..utils.config import db_url
 
-## Create the Engine
+
+# Create Database Engine
 engine = create_async_engine(
     url=db_url,
+    echo=False,
 )
 
+
+# Create Async Session
 AsyncSessionLocal = async_sessionmaker(
     bind=engine,
     expire_on_commit=False,
 )
 
 
-## Create the database
-async def init_db():
-    async with engine.begin() as conniction:
-        await conniction.run_sync(SQLModel.metadata.create_all)
-
-
-## Open sessions with the database
+# Database Session Dependency
 async def get_session():
     async with AsyncSessionLocal() as session:
         yield session
+
+
+# Close Database Connection
+async def close_db():
+    await engine.dispose()

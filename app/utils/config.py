@@ -1,11 +1,12 @@
+
 from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_FILE_PATH = BASE_DIR / ".env"
 
 
-## The main Settings for all classes
 class BaseConfigurations(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=ENV_FILE_PATH,
@@ -15,63 +16,57 @@ class BaseConfigurations(BaseSettings):
 
 
 class AppSettings(BaseConfigurations):
-    APP_NAME: str = "Hand_Drawn_animation"
+    APP_NAME: str = "Neuro_Symmetry_CV"
     APP_VERSION: str = "1.0.0"
 
-    # Where the browser can reach this frontend (used in e-mail links).
-    FRONTEND_URL: str = "http://localhost:8000/login"
-
-    # Comma separated list of origins allowed to call the API from a browser.
+    FRONTEND_URL: str = "http://localhost:8000"
     CORS_ORIGINS: str = "*"
 
 
 class DataBase(BaseConfigurations):
-    POATGRES_HOST: str = "localhost"
+    POSTGRES_HOST: str = "localhost"
     POSTGRES_PORT: int = 5432
     POSTGRES_USER: str = "postgres"
-    POSTGRES_PASSWORD: str = "1123"
-    POSTGRES_DB: str = "Hand_Drawn_animationDB"
+    POSTGRES_PASSWORD: str
+    POSTGRES_DB: str = "Neuro_Symmetry_CV"
 
 
 class JwtSetting(BaseConfigurations):
     JWT_SECRET_KEY: str
-    JWT_ALGORITHM: str
+    JWT_ALGORITHM: str = "HS256"
 
 
 class MailConfig(BaseConfigurations):
     MAIL_USERNAME: str
     MAIL_PASSWORD: str
-    MAIL_PORT: int
-    MAIL_SERVER: str
+    MAIL_PORT: int = 587
+    MAIL_SERVER: str = "smtp.gmail.com"
     MAIL_STARTTLS: bool = True
     MAIL_SSL_TLS: bool = False
     MAIL_FROM: str
-    MAIL_FROM_NAME: str
+    MAIL_FROM_NAME: str = "Neuro_Symmetry_CV"
 
-    ## mail verification
-    DOMAIN_NAME: str
+    DOMAIN_NAME: str = "localhost:8000"
 
 
-## open a connection with Redis database
 class RedisConfig(BaseConfigurations):
     REDIS_URL: str = "redis://localhost:6379/0"
 
 
-## initiate objects from Config Classes
+# Initialize Settings
+app_settings = AppSettings()
 db = DataBase()
 jwt_settings = JwtSetting()
 mail_settings = MailConfig()
 redis_settings = RedisConfig()
 
 
-## Create the DataBase URL
+# Create Database URL
 def data_base_url(db: DataBase) -> str:
     return (
         f"postgresql+asyncpg://{db.POSTGRES_USER}:{db.POSTGRES_PASSWORD}"
-        f"@{db.POATGRES_HOST}:{db.POSTGRES_PORT}/{db.POSTGRES_DB}"
+        f"@{db.POSTGRES_HOST}:{db.POSTGRES_PORT}/{db.POSTGRES_DB}"
     )
 
 
-## Fixed Settings
-app_settings = AppSettings()
 db_url = data_base_url(db)

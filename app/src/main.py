@@ -1,31 +1,28 @@
-from contextlib import asynccontextmanager
-from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
 
 from ..utils.config import app_settings
-from ..database.db_connection import init_db
+from ..database.db_connection import close_db
+from ..database.redis_connection import close_redis
 from ..routers.user_router import user_router
-
-
-FRONTEND_FILE = (
-    Path(__file__).resolve().parent.parent / "frontend" / "login.html"
-)
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    print("Application is starting...")
 
-    print("The server is running ...")
+    try:
+        yield
+    finally:
+        try:
+            await close_redis()
+        finally:
+            await close_db()
 
-    await init_db()
-
-    yield
-
-    print("Shutdown the server ...")
-
+    print("Application is shutting down...")
 
 app = FastAPI(
     title=app_settings.APP_NAME,
@@ -33,7 +30,8 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# Let the standalone HTML page (file:// or any local dev server) call the API.
+
+# CORS Configuration
 allowed_origins = [
     origin.strip()
     for origin in app_settings.CORS_ORIGINS.split(",")
@@ -49,6 +47,7 @@ app.add_middleware(
 )
 
 
+# Routers
 app.include_router(
     user_router,
     prefix="/api/v1/users",
@@ -56,22 +55,9 @@ app.include_router(
 )
 
 
+# Health Check
 @app.get("/")
-async def healthy_check():
-
+async def health_check():
     return {
-        "message": "The server is up and running"
+        "message": "Neuro Symmetry CV Backend is running successfully"
     }
-
-
-@app.get("/login", include_in_schema=False)
-async def login_page():
-
-    if not FRONTEND_FILE.is_file():
-
-        raise HTTPException(
-            status_code=404,
-            detail="Frontend page is missing",
-        )
-
-    return FileResponse(FRONTEND_FILE)

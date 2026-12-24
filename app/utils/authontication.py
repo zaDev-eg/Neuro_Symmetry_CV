@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 import jwt
 
-from fastapi import HTTPException
+from fastapi import HTTPException, status
 
 from itsdangerous import (
     URLSafeTimedSerializer,
@@ -22,7 +22,6 @@ serializer = URLSafeTimedSerializer(
     salt="email_verification",
 )
 
-
 password_reset_serializer = URLSafeTimedSerializer(
     secret_key=jwt_settings.JWT_SECRET_KEY,
     salt="password_reset",
@@ -37,53 +36,59 @@ def create_access_token(
     user_data: dict,
     expire: timedelta | None = None,
     refresh: bool = False,
-):
+) -> str:
 
     payload = {
         "user": user_data,
         "exp": datetime.now(timezone.utc) + (
-            expire or timedelta(seconds=ACCESS_TOKEN_EXPIRY)
+            expire if expire is not None
+            else timedelta(seconds=ACCESS_TOKEN_EXPIRY)
         ),
         "jti": str(uuid.uuid4()),
         "refresh": refresh,
     }
 
-    token = jwt.encode(
+    return jwt.encode(
         payload,
         jwt_settings.JWT_SECRET_KEY,
         algorithm=jwt_settings.JWT_ALGORITHM,
     )
 
-    return token
 
-
-def varify_access_token(token: str):
+def varify_access_token(token: str) -> dict:
 
     try:
-
-        return jwt.decode(
+        payload = jwt.decode(
             token,
             jwt_settings.JWT_SECRET_KEY,
             algorithms=[jwt_settings.JWT_ALGORITHM],
+            options={
+                "require": ["exp", "jti", "user", "refresh"],
+            },
         )
 
-    except jwt.ExpiredSignatureError:
+        if not isinstance(payload.get("user"), dict):
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid token payload",
+            )
 
+        return payload
+
+    except jwt.ExpiredSignatureError:
         raise HTTPException(
-            status_code=401,
+            status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Token has expired",
         )
 
     except jwt.PyJWTError:
-
         raise HTTPException(
-            status_code=401,
+            status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid token",
         )
 
 
 def create_url_safe_token(data: dict) -> str:
-
     return serializer.dumps(data)
 
 
@@ -93,29 +98,31 @@ def varify_url_safe_token(
 ) -> dict | None:
 
     try:
-
-        return serializer.loads(
+        data = serializer.loads(
             token,
             max_age=max_age,
         )
 
-    except (SignatureExpired, BadSignature):
+        return data if isinstance(data, dict) else None
 
+    except (SignatureExpired, BadSignature):
         return None
 
     except Exception:
-
         logging.exception(
             "Verification token could not be decoded"
         )
-
         return None
 
 
 def create_password_reset_token(data: dict) -> str:
 
-    return password_reset_serializer.dumps(data)
+    payload = {
+        **data,
+        "jti": str(uuid.uuid4()),
+    }
 
+    return password_reset_serializer.dumps(payload)
 
 def varify_password_reset_token(
     token: str,
@@ -123,20 +130,18 @@ def varify_password_reset_token(
 ) -> dict | None:
 
     try:
-
-        return password_reset_serializer.loads(
+        data = password_reset_serializer.loads(
             token,
             max_age=max_age,
         )
 
-    except (SignatureExpired, BadSignature):
+        return data if isinstance(data, dict) else None
 
+    except (SignatureExpired, BadSignature):
         return None
 
     except Exception:
-
         logging.exception(
             "Password reset token could not be decoded"
         )
-
         return None

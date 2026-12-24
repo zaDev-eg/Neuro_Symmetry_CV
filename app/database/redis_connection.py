@@ -1,40 +1,70 @@
-from datetime import datetime, timezone
+
+import time
+
 import redis.asyncio as aioredis
+
 from ..utils.config import redis_settings
 
-## Create the connection
-token_blocklist = aioredis.from_url(redis_settings.REDIS_URL)
+
+token_blocklist = aioredis.from_url(
+    redis_settings.REDIS_URL,
+    decode_responses=True,
+)
 
 
-## Method that will add tokens in the blocklist
 async def add_tokens_to_blocklist(
     token_data: dict,
-    exp: int | None = None,
 ) -> None:
-    jti = token_data.get("jti")
-    if not jti:
-        return
 
-    if exp is None:
-        exp_timestamp = token_data.get("exp")
-        if exp_timestamp:
-            remaining = int(exp_timestamp - datetime.now(timezone.utc).timestamp())
-            exp = max(remaining, 1)
-        else:
-            exp = 3600
+    jti = token_data.get("jti")
+    exp = token_data.get("exp")
+
+    if not jti or not isinstance(exp, (int, float)):
+        raise ValueError("Invalid token data")
+
+    remaining = max(
+        int(exp - time.time()),
+        1,
+    )
 
     await token_blocklist.set(
         name=jti,
         value="revoked",
-        ex=exp,
+        ex=remaining,
     )
 
 
-## Method that will check if the token is already exist in blocklist
-async def check_blocklist(token_data: dict) -> bool:
+async def check_blocklist(
+    token_data: dict,
+) -> bool:
+
     jti = token_data.get("jti")
+
     if not jti:
         return False
 
-    check = await token_blocklist.get(jti)
-    return check is not None
+    result = await token_blocklist.get(jti)
+
+    return result is not None
+
+
+async def consume_one_time_token(
+    jti: str,
+    expires_in: int = 1800,
+) -> bool:
+
+    if not jti:
+        return False
+
+    result = await token_blocklist.set(
+        name=f"used:password-reset:{jti}",
+        value="used",
+        ex=expires_in,
+        nx=True,
+    )
+
+    return bool(result)
+
+
+async def close_redis() -> None:
+    await token_blocklist.aclose()

@@ -8,8 +8,11 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from ..database.db_connection import get_session
-from ..database.redis_connection import add_tokens_to_blocklist
-
+from ..database.redis_connection import (
+    add_tokens_to_blocklist,
+    check_blocklist,
+    consume_one_time_token,
+)
 from ..services.user_crud_logic import UserService
 
 from ..schemas.request_schema import (
@@ -20,6 +23,7 @@ from ..schemas.request_schema import (
     UpdateUser,
     UpdateUserRole,
     GetUser,
+    LogoutRequest,
 )
 
 from ..utils.authorization import (
@@ -30,6 +34,7 @@ from ..utils.authorization import (
 )
 
 from ..utils.authontication import (
+    varify_access_token,
     create_access_token,
     create_url_safe_token,
     varify_url_safe_token,
@@ -292,11 +297,13 @@ async def reset_password(
         Depends(get_session),
     ],
 ):
-
     token_data = varify_password_reset_token(data.token)
 
-    if not token_data or not token_data.get("email"):
-
+    if (
+        not token_data
+        or not token_data.get("email")
+        or not token_data.get("jti")
+    ):
         raise HTTPException(
             status_code=400,
             detail="Invalid or expired reset link",
@@ -308,10 +315,19 @@ async def reset_password(
     )
 
     if user is None:
-
         raise HTTPException(
-            status_code=404,
-            detail="User not found",
+            status_code=400,
+            detail="Invalid or expired reset link",
+        )
+
+    consumed = await consume_one_time_token(
+        token_data["jti"],
+    )
+
+    if not consumed:
+        raise HTTPException(
+            status_code=400,
+            detail="This reset link has already been used",
         )
 
     await service.set_user_password(
@@ -340,15 +356,12 @@ async def refresh(
         Depends(get_session),
     ],
 ):
-
     try:
-
         user_id = UUID(
             token_data["user"]["user_id"]
         )
 
     except (KeyError, TypeError, ValueError):
-
         raise HTTPException(
             status_code=401,
             detail="Invalid refresh token",
@@ -360,11 +373,18 @@ async def refresh(
     )
 
     if user is None:
-
         raise HTTPException(
             status_code=401,
             detail="User no longer exists",
         )
+
+    if not user.is_verified:
+        raise HTTPException(
+            status_code=403,
+            detail="Email verification is required",
+        )
+
+    await add_tokens_to_blocklist(token_data)
 
     return _token_pair(user)
 
@@ -375,21 +395,39 @@ async def refresh(
 
 @router.post("/logout")
 async def logout(
-    token_data: Annotated[
+    data: LogoutRequest,
+    access_token_data: Annotated[
         dict,
         Depends(get_access_token_data),
     ],
 ):
-
-    remaining = max(
-        1,
-        int(token_data["exp"] - time.time()),
+    refresh_token_data = varify_access_token(
+        data.refresh_token
     )
 
-    await add_tokens_to_blocklist(
-        token_data,
-        exp=remaining,
-    )
+    if refresh_token_data.get("refresh") is not True:
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid refresh token",
+        )
+
+    access_user_id = access_token_data["user"].get("user_id")
+    refresh_user_id = refresh_token_data["user"].get("user_id")
+
+    if not access_user_id or access_user_id != refresh_user_id:
+        raise HTTPException(
+            status_code=401,
+            detail="Tokens do not belong to the same user",
+        )
+
+    if await check_blocklist(refresh_token_data):
+        raise HTTPException(
+            status_code=401,
+            detail="Refresh token has already been revoked",
+        )
+
+    await add_tokens_to_blocklist(access_token_data)
+    await add_tokens_to_blocklist(refresh_token_data)
 
     return {
         "message": "Logged out successfully"
@@ -425,12 +463,18 @@ async def update_me(
 ):
 
     updated_user = await service.update_user(
-        user,
-        data,
-        session,
+    user,
+    data,
+    session,
     )
 
-    return updated_user
+    if updated_user is None:
+        raise HTTPException(
+            status_code=409,
+            detail="Email is already in use",
+        )
+
+    return GetUser.model_validate(updated_user)
 
 
 @router.delete(
@@ -522,14 +566,12 @@ async def admin_update_user(
         Depends(get_session),
     ],
 ):
-
     user = await service.get_user_by_id(
         user_id,
         session,
     )
 
     if user is None:
-
         raise HTTPException(
             status_code=404,
             detail="User not found",
@@ -541,7 +583,13 @@ async def admin_update_user(
         session,
     )
 
-    return updated_user
+    if updated_user is None:
+        raise HTTPException(
+            status_code=409,
+            detail="Email is already in use",
+        )
+
+    return GetUser.model_validate(updated_user)
 
 
 # Change user role
