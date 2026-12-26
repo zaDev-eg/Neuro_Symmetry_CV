@@ -2,13 +2,18 @@
 from uuid import UUID
 from datetime import datetime, timezone
 
-from sqlalchemy import select
+from sqlalchemy import delete, func, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from ..models.clinic_model import PatientModel, SessionModel
 from ..models.user_model import UserModel
 from ..schemas.request_schema import CreateUser, UpdateUser, UserRole
 from ..utils.password_hashing import hashing_password, varifying_password
+
+
+def _norm_email(email: str) -> str:
+    return str(email).strip().lower()
 
 
 class UserService:
@@ -31,8 +36,9 @@ class UserService:
         session: AsyncSession,
     ) -> UserModel | None:
 
+        normalized = _norm_email(email)
         result = await session.execute(
-            select(UserModel).where(UserModel.email == email)
+            select(UserModel).where(func.lower(UserModel.email) == normalized)
         )
 
         return result.scalars().first()
@@ -81,7 +87,7 @@ class UserService:
 
         user = UserModel(
             username=user_data.username,
-            email=str(user_data.email),
+            email=_norm_email(user_data.email),
             hashed_password=hashing_password(user_data.password),
             role=UserRole.USER.value,
             is_verified=False,
@@ -116,7 +122,7 @@ class UserService:
         new_email = updates.pop("email", None)
 
         if new_email is not None:
-            new_email = str(new_email)
+            new_email = _norm_email(new_email)
 
             existing_user = await self.get_user_by_email(
                 new_email,
@@ -135,7 +141,7 @@ class UserService:
         if new_password is not None:
             user.hashed_password = hashing_password(new_password)
 
-        if new_email is not None and new_email != user.email:
+        if new_email is not None and new_email != _norm_email(user.email):
             user.email = new_email
             user.is_verified = False
 
@@ -177,6 +183,14 @@ class UserService:
         session: AsyncSession,
     ) -> None:
 
+        # Delete child rows explicitly so deletion works even on databases
+        # created before ON DELETE CASCADE constraints were added.
+        await session.execute(
+            delete(SessionModel).where(SessionModel.doctor_id == user.user_id)
+        )
+        await session.execute(
+            delete(PatientModel).where(PatientModel.doctor_id == user.user_id)
+        )
         await session.delete(user)
         await session.commit()
 

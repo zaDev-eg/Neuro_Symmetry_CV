@@ -1,0 +1,1526 @@
+name,patient,label,hb,source
+norm_10__000540,unaff_10,Normal,1.0,normal
+norm_10__001080,unaff_10,Normal,1.0,normal
+norm_10__001620,unaff_10,Normal,1.0,normal
+norm_10__002170,unaff_10,Normal,1.0,normal
+norm_10__002710,unaff_10,Normal,1.0,normal
+norm_10__003250,unaff_10,Normal,1.0,normal
+norm_11__000530,unaff_11,Normal,1.0,normal
+norm_11__001050,unaff_11,Normal,1.0,normal
+norm_11__001580,unaff_11,Normal,1.0,normal
+norm_11__002110,unaff_11,Normal,1.0,normal
+norm_11__002640,unaff_11,Normal,1.0,normal
+norm_11__003160,unaff_11,Normal,1.0,normal
+norm_12__000380,unaff_12,Normal,1.0,normal
+norm_12__000760,unaff_12,Normal,1.0,normal
+norm_12__001140,unaff_12,Normal,1.0,normal
+norm_12__001510,unaff_12,Normal,1.0,normal
+norm_12__001890,unaff_12,Normal,1.0,normal
+norm_12__002270,unaff_12,Normal,1.0,normal
+norm_13__000520,unaff_13,Normal,1.0,normal
+norm_13__001050,unaff_13,Normal,1.0,normal
+norm_13__001570,unaff_13,Normal,1.0,normal
+norm_13__002090,unaff_13,Normal,1.0,normal
+norm_13__002610,unaff_13,Normal,1.0,normal
+norm_13__003140,unaff_13,Normal,1.0,normal
+norm_14__000460,unaff_14,Normal,1.0,normal
+norm_14__000930,unaff_14,Normal,1.0,normal
+norm_14__001390,unaff_14,Normal,1.0,normal
+norm_14__001850,unaff_14,Normal,1.0,normal
+norm_14__002310,unaff_14,Normal,1.0,normal
+norm_14__002780,unaff_14,Normal,1.0,normal
+norm_15__000590,unaff_15,Normal,1.0,normal
+norm_15__001190,unaff_15,Normal,1.0,normal
+norm_15__001780,unaff_15,Normal,1.0,normal
+norm_15__002380,unaff_15,Normal,1.0,normal
+norm_15__002970,unaff_15,Normal,1.0,normal
+norm_15__003570,unaff_15,Normal,1.0,normal
+norm_16__000470,unaff_16,Normal,1.0,normal
+norm_16__000950,unaff_16,Normal,1.0,normal
+norm_16__001420,unaff_16,Normal,1.0,normal
+norm_16__001890,unaff_16,Normal,1.0,normal
+norm_16__002360,unaff_16,Normal,1.0,normal
+norm_16__002840,unaff_16,Normal,1.0,normal
+norm_17__000860,unaff_17,Normal,1.0,normal
+norm_17__001720,unaff_17,Normal,1.0,normal
+norm_17__002580,unaff_17,Normal,1.0,normal
+norm_17__003440,unaff_17,Normal,1.0,normal
+norm_17__004300,unaff_17,Normal,1.0,normal
+norm_17__005160,unaff_17,Normal,1.0,normal
+norm_18__000520,unaff_18,Normal,1.0,normal
+norm_18__001040,unaff_18,Normal,1.0,normal
+norm_18__001560,unaff_18,Normal,1.0,normal
+norm_18__002070,unaff_18,Normal,1.0,normal
+norm_18__002590,unaff_18,Normal,1.0,normal
+norm_18__003110,unaff_18,Normal,1.0,normal
+norm_19__000530,unaff_19,Normal,1.0,normal
+norm_19__001050,unaff_19,Normal,1.0,normal
+norm_19__001580,unaff_19,Normal,1.0,normal
+norm_19__002110,unaff_19,Normal,1.0,normal
+norm_19__002640,unaff_19,Normal,1.0,normal
+norm_19__003160,unaff_19,Normal,1.0,normal
+norm_1__001280,unaff_1,Normal,1.0,normal
+norm_1__002570,unaff_1,Normal,1.0,normal
+norm_1__003850,unaff_1,Normal,1.0,normal
+norm_1__005140,unaff_1,Normal,1.0,normal
+norm_1__006420,unaff_1,Normal,1.0,normal
+norm_1__007710,unaff_1,Normal,1.0,normal
+norm_20__000520,unaff_20,Normal,1.0,normal
+norm_20__001030,unaff_20,Normal,1.0,normal
+norm_20__001550,unaff_20,Normal,1.0,normal
+norm_20__002060,unaff_20,Normal,1.0,normal
+norm_20__002580,unaff_20,Normal,1.0,normal
+norm_20__003090,unaff_20,Normal,1.0,normal
+norm_21__000260,unaff_21,Normal,1.0,normal
+norm_21__000510,unaff_21,Normal,1.0,normal
+norm_21__000770,unaff_21,Normal,1.0,normal
+norm_21__001020,unaff_21,Normal,1.0,normal
+norm_21__001280,unaff_21,Normal,1.0,normal
+norm_21__001530,unaff_21,Normal,1.0,normal
+norm_22__000260,unaff_22,Normal,1.0,normal
+norm_22__000510,unaff_22,Normal,1.0,normal
+norm_22__000770,unaff_22,Normal,1.0,normal
+norm_22__001020,unaff_22,Normal,1.0,normal
+norm_22__001280,unaff_22,Normal,1.0,normal
+norm_22__001530,unaff_22,Normal,1.0,normal
+norm_2__001280,unaff_2,Normal,1.0,normal
+norm_2__002570,unaff_2,Normal,1.0,normal
+norm_2__003850,unaff_2,Normal,1.0,normal
+norm_2__005140,unaff_2,Normal,1.0,normal
+norm_2__006420,unaff_2,Normal,1.0,normal
+norm_2__007710,unaff_2,Normal,1.0,normal
+norm_3__001280,unaff_3,Normal,1.0,normal
+norm_3__002570,unaff_3,Normal,1.0,normal
+norm_3__003850,unaff_3,Normal,1.0,normal
+norm_3__005140,unaff_3,Normal,1.0,normal
+norm_3__006420,unaff_3,Normal,1.0,normal
+norm_3__007710,unaff_3,Normal,1.0,normal
+norm_4__001280,unaff_4,Normal,1.0,normal
+norm_4__002570,unaff_4,Normal,1.0,normal
+norm_4__003850,unaff_4,Normal,1.0,normal
+norm_4__005140,unaff_4,Normal,1.0,normal
+norm_4__006420,unaff_4,Normal,1.0,normal
+norm_4__007710,unaff_4,Normal,1.0,normal
+norm_5__000340,unaff_5,Normal,1.0,normal
+norm_5__000680,unaff_5,Normal,1.0,normal
+norm_5__001020,unaff_5,Normal,1.0,normal
+norm_5__001350,unaff_5,Normal,1.0,normal
+norm_5__001690,unaff_5,Normal,1.0,normal
+norm_5__002030,unaff_5,Normal,1.0,normal
+norm_6__000520,unaff_6,Normal,1.0,normal
+norm_6__001030,unaff_6,Normal,1.0,normal
+norm_6__001550,unaff_6,Normal,1.0,normal
+norm_6__002070,unaff_6,Normal,1.0,normal
+norm_6__002590,unaff_6,Normal,1.0,normal
+norm_6__003100,unaff_6,Normal,1.0,normal
+norm_7__000530,unaff_7,Normal,1.0,normal
+norm_7__001060,unaff_7,Normal,1.0,normal
+norm_7__001590,unaff_7,Normal,1.0,normal
+norm_7__002130,unaff_7,Normal,1.0,normal
+norm_7__002660,unaff_7,Normal,1.0,normal
+norm_7__003190,unaff_7,Normal,1.0,normal
+norm_8__000540,unaff_8,Normal,1.0,normal
+norm_8__001090,unaff_8,Normal,1.0,normal
+norm_8__001630,unaff_8,Normal,1.0,normal
+norm_8__002170,unaff_8,Normal,1.0,normal
+norm_8__002710,unaff_8,Normal,1.0,normal
+norm_8__003260,unaff_8,Normal,1.0,normal
+norm_9__000530,unaff_9,Normal,1.0,normal
+norm_9__001060,unaff_9,Normal,1.0,normal
+norm_9__001590,unaff_9,Normal,1.0,normal
+norm_9__002110,unaff_9,Normal,1.0,normal
+norm_9__002640,unaff_9,Normal,1.0,normal
+norm_9__003170,unaff_9,Normal,1.0,normal
+pn_una_10__000190,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__000330,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__000470,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__000620,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__000760,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__000900,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001040,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001180,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001330,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001470,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001610,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001750,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__001890,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002040,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002180,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002460,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002610,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002750,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__002890,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__003030,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__003170,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__003320,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__003460,unaff_10,Normal,1.0,pn_unaff
+pn_una_10__003600,unaff_10,Normal,1.0,pn_unaff
+pn_una_11__000180,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__000320,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__000460,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__000600,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__000740,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__000870,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001010,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001150,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001290,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001430,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001570,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001710,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001840,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__001980,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002120,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002260,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002400,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002540,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002680,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002820,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__002960,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__003090,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__003230,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__003370,unaff_11,Normal,1.0,pn_unaff
+pn_una_11__003510,unaff_11,Normal,1.0,pn_unaff
+pn_una_12__000230,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000330,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000430,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000530,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000630,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000730,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000830,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__000930,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001030,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001130,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001330,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001420,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001620,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001720,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001820,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__001920,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002020,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002120,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002220,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002320,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002420,unaff_12,Normal,1.0,pn_unaff
+pn_una_12__002520,unaff_12,Normal,1.0,pn_unaff
+pn_una_13__000180,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__000320,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__000460,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__000590,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__000730,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__000870,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001000,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001140,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001280,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001420,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001560,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001690,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001830,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__001970,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002100,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002240,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002380,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002520,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002660,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002790,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__002930,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__003070,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__003200,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__003340,unaff_13,Normal,1.0,pn_unaff
+pn_una_13__003480,unaff_13,Normal,1.0,pn_unaff
+pn_una_14__000160,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000280,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000400,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000520,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000650,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000770,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__000890,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001010,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001130,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001260,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001380,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001500,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001620,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001740,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001860,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__001980,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002110,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002230,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002350,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002470,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002590,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002720,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002840,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__002960,unaff_14,Normal,1.0,pn_unaff
+pn_una_14__003080,unaff_14,Normal,1.0,pn_unaff
+pn_una_15__000200,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__000360,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__000510,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__000670,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__000830,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__000980,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001140,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001300,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001450,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001610,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001770,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__001920,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002080,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002240,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002390,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002550,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002710,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__002860,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003020,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003180,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003330,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003490,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003650,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003800,unaff_15,Normal,1.0,pn_unaff
+pn_una_15__003960,unaff_15,Normal,1.0,pn_unaff
+pn_una_16__000160,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000280,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000410,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000530,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000660,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000780,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__000910,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001030,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001160,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001280,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001410,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001530,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001660,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001780,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__001900,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002030,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002150,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002280,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002400,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002530,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002650,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002780,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__002900,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__003030,unaff_16,Normal,1.0,pn_unaff
+pn_una_16__003150,unaff_16,Normal,1.0,pn_unaff
+pn_una_17__000300,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__000530,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__000750,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__000980,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__001200,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__001430,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__001660,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__001880,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__002110,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__002330,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__002560,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__002780,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__003010,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__003240,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__003460,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__003690,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__003910,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__004140,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__004360,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__004590,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__004820,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__005040,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__005270,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__005490,unaff_17,Normal,1.0,pn_unaff
+pn_una_17__005720,unaff_17,Normal,1.0,pn_unaff
+pn_una_18__000180,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__000450,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__000590,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__000720,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__000860,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001000,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001130,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001270,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001410,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001540,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001680,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001820,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__001950,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002090,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002220,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002360,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002500,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002770,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__002900,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__003040,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__003180,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__003310,unaff_18,Normal,1.0,pn_unaff
+pn_una_18__003450,unaff_18,Normal,1.0,pn_unaff
+pn_una_19__000180,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__000320,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__000460,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__000600,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__000740,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__000870,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001010,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001150,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001290,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001430,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001570,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001710,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001840,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__001980,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002120,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002260,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002400,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002540,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002680,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002820,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__002960,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__003090,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__003230,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__003370,unaff_19,Normal,1.0,pn_unaff
+pn_una_19__003510,unaff_19,Normal,1.0,pn_unaff
+pn_una_1__000450,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__000790,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__001120,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__001460,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__001800,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__002140,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__002470,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__002810,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__003150,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__003480,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__003820,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__004160,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__004490,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__004830,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__005170,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__005510,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__005840,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__006180,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__006520,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__006850,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__007190,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__007530,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__007870,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__008200,unaff_1,Normal,1.0,pn_unaff
+pn_una_1__008540,unaff_1,Normal,1.0,pn_unaff
+pn_una_20__000180,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000320,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000450,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000590,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000720,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000860,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__000990,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001130,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001260,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001400,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001530,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001670,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001800,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__001940,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002080,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002210,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002350,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002480,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002620,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002750,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__002890,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__003020,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__003160,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__003290,unaff_20,Normal,1.0,pn_unaff
+pn_una_20__003430,unaff_20,Normal,1.0,pn_unaff
+pn_una_21__000090,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000160,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000220,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000290,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000360,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000430,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000490,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000560,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000630,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000690,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000760,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000830,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000890,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__000960,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001030,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001100,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001160,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001230,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001300,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001360,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001430,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001500,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001570,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001630,unaff_21,Normal,1.0,pn_unaff
+pn_una_21__001700,unaff_21,Normal,1.0,pn_unaff
+pn_una_22__000090,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000160,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000220,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000290,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000360,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000430,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000490,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000560,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000630,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000690,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000760,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000830,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000890,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__000960,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001030,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001100,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001160,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001230,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001300,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001360,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001430,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001500,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001570,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001630,unaff_22,Normal,1.0,pn_unaff
+pn_una_22__001700,unaff_22,Normal,1.0,pn_unaff
+pn_una_2__000450,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__000790,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__001120,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__001460,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__002140,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__002470,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__002810,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__003150,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__003480,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__003820,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__004160,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__004490,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__004830,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__005170,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__005510,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__005840,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__006180,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__006520,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__006850,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__007190,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__007530,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__007870,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__008200,unaff_2,Normal,1.0,pn_unaff
+pn_una_2__008540,unaff_2,Normal,1.0,pn_unaff
+pn_una_3__000450,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__000790,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__001120,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__001460,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__001800,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__002140,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__002470,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__002810,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__003150,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__003480,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__003820,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__004160,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__004490,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__004830,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__005170,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__005510,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__005840,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__006180,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__006520,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__006850,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__007190,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__007530,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__007870,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__008200,unaff_3,Normal,1.0,pn_unaff
+pn_una_3__008540,unaff_3,Normal,1.0,pn_unaff
+pn_una_4__000450,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__000790,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__001120,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__001460,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__001800,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__002140,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__002470,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__002810,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__003150,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__003480,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__003820,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__004160,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__004490,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__004830,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__005170,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__005510,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__005840,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__006180,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__006520,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__006850,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__007190,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__007530,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__007870,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__008200,unaff_4,Normal,1.0,pn_unaff
+pn_una_4__008540,unaff_4,Normal,1.0,pn_unaff
+pn_una_5__000110,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000200,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000290,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000380,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000470,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000560,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000650,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000830,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__000920,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001010,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001100,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001190,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001270,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001360,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001450,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001540,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001630,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001720,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001810,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001900,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__001990,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__002080,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__002170,unaff_5,Normal,1.0,pn_unaff
+pn_una_5__002260,unaff_5,Normal,1.0,pn_unaff
+pn_una_6__000180,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__000320,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__000450,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__000590,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__000720,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__000860,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001000,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001130,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001270,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001400,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001540,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001670,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001810,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__001950,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002080,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002220,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002350,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002490,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002620,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002760,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__002900,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__003030,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__003170,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__003300,unaff_6,Normal,1.0,pn_unaff
+pn_una_6__003440,unaff_6,Normal,1.0,pn_unaff
+pn_una_7__000180,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__000320,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__000460,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__000600,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__000740,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__000880,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001020,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001160,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001300,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001440,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001580,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001720,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__001860,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002000,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002140,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002280,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002420,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002560,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002700,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002840,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__002980,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__003120,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__003260,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__003400,unaff_7,Normal,1.0,pn_unaff
+pn_una_7__003540,unaff_7,Normal,1.0,pn_unaff
+pn_una_8__000190,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__000330,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__000470,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__000620,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__000760,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__000900,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001050,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001190,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001330,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001470,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001610,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001760,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__001900,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002040,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002190,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002330,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002470,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002610,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002750,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__002900,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__003040,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__003180,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__003330,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__003470,unaff_8,Normal,1.0,pn_unaff
+pn_una_8__003610,unaff_8,Normal,1.0,pn_unaff
+pn_una_9__000180,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__000320,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__000460,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__000600,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__000740,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__000880,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001020,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001150,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001290,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001430,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001570,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001710,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001850,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__001990,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002130,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002270,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002410,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002550,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002680,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002820,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__002960,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__003100,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__003240,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__003380,unaff_9,Normal,1.0,pn_unaff
+pn_una_9__003520,unaff_9,Normal,1.0,pn_unaff
+10__10__10_M_eye1,yfp_10,Mild,3.0,yfp
+10__10__10_M_eye10,yfp_10,Mild,3.0,yfp
+10__10__10_M_eye11,yfp_10,Mild,3.0,yfp
+10__10__10_M_eye12,yfp_10,Mild,3.0,yfp
+10__10__10_Mi_eyebrow1,yfp_10,Mild,2.0,yfp
+10__10__10_Mi_eyebrow10,yfp_10,Mild,2.0,yfp
+1276__1276__1276,yfp_1276,Mild,3.0,yfp
+1336__1336__1336,yfp_1336,Mild,3.0,yfp
+14__14__14_M_eye1,yfp_14,Mild,3.0,yfp
+14__14__14_M_eyebrow1,yfp_14,Mild,3.0,yfp
+14__14__14_M_eyebrow10,yfp_14,Mild,3.0,yfp
+14__14__14_Mi_eye1,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye10,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye11,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye12,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye13,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye14,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye15,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye16,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye17,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye18,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye19,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye2,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye20,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye21,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye22,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye23,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye24,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye25,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye26,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye27,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye28,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye29,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye3,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye30,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye31,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye32,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye33,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye34,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye35,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye36,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye37,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye38,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye4,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye5,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye6,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye7,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye8,yfp_14,Mild,2.0,yfp
+14__14__14_Mi_eye9,yfp_14,Mild,2.0,yfp
+1551__1551__1551,yfp_1551,Mild,3.0,yfp
+156__156__156,yfp_156,Mild,3.0,yfp
+15__15__15_M.S_eye1,yfp_15,Mild,4.0,yfp
+15__15__15_M.S_eye10,yfp_15,Mild,4.0,yfp
+15__15__15_M.S_eye11,yfp_15,Mild,4.0,yfp
+15__15__15_M.S_eye12,yfp_15,Mild,4.0,yfp
+15__15__15_M_eyebrow1,yfp_15,Mild,3.0,yfp
+15__15__15_M_eyebrow10,yfp_15,Mild,3.0,yfp
+1651__1651__1651,yfp_1651,Mild,3.0,yfp
+16__16__16_M.S_eye1,yfp_16,Mild,4.0,yfp
+16__16__16_M.S_eye10,yfp_16,Mild,4.0,yfp
+16__16__16_M.S_eye11,yfp_16,Mild,4.0,yfp
+16__16__16_M.S_eye12,yfp_16,Mild,4.0,yfp
+16__16__16_M_eyebrow1,yfp_16,Mild,3.0,yfp
+16__16__16_M_eyebrow10,yfp_16,Mild,3.0,yfp
+17__17__17_M_eye1,yfp_17,Mild,3.0,yfp
+17__17__17_M_eye11,yfp_17,Mild,3.0,yfp
+17__17__17_M_eye12,yfp_17,Mild,3.0,yfp
+17__17__17_M_eyebrow1,yfp_17,Mild,3.0,yfp
+17__17__17_M_eyebrow10,yfp_17,Mild,3.0,yfp
+1836__1836__1836,yfp_1836,Mild,3.0,yfp
+1841__1841__1841,yfp_1841,Mild,3.0,yfp
+1846__1846__1846,yfp_1846,Mild,3.0,yfp
+1851__1851__1851,yfp_1851,Mild,3.0,yfp
+1856__1856__1856,yfp_1856,Mild,3.0,yfp
+1861__1861__1861,yfp_1861,Mild,3.0,yfp
+1866__1866__1866,yfp_1866,Mild,3.0,yfp
+1871__1871__1871,yfp_1871,Mild,3.0,yfp
+1876__1876__1876,yfp_1876,Mild,3.0,yfp
+1881__1881__1881,yfp_1881,Mild,3.0,yfp
+1886__1886__1886,yfp_1886,Mild,3.0,yfp
+1891__1891__1891,yfp_1891,Mild,3.0,yfp
+1896__1896__1896,yfp_1896,Mild,3.0,yfp
+18__18__18_M.S_eye1,yfp_18,Mild,4.0,yfp
+18__18__18_M.S_eye10,yfp_18,Mild,4.0,yfp
+18__18__18_M.S_eye100,yfp_18,Mild,4.0,yfp
+18__18__18_M.S_eye101,yfp_18,Mild,4.0,yfp
+1901__1901__1901,yfp_1901,Mild,3.0,yfp
+1906__1906__1906,yfp_1906,Mild,3.0,yfp
+1911__1911__1911,yfp_1911,Mild,3.0,yfp
+1916__1916__1916,yfp_1916,Mild,3.0,yfp
+1986__1986__1986,yfp_1986,Mild,3.0,yfp
+1__1__1_M_eye1,yfp_1,Mild,3.0,yfp
+1__1__1_M_eye100,yfp_1,Mild,3.0,yfp
+1__1__1_M_eye101,yfp_1,Mild,3.0,yfp
+1__1__1_M_eyebrow1,yfp_1,Mild,3.0,yfp
+1__1__1_M_eyebrow10,yfp_1,Mild,3.0,yfp
+2056__2056__2056,yfp_2056,Mild,3.0,yfp
+20__20__20_M_eye10,yfp_20,Mild,3.0,yfp
+20__20__20_M_eye100,yfp_20,Mild,3.0,yfp
+20__20__20_M_eye101,yfp_20,Mild,3.0,yfp
+20__20__20_M_eyebrow1,yfp_20,Mild,3.0,yfp
+20__20__20_M_eyebrow10,yfp_20,Mild,3.0,yfp
+221__221__221,yfp_221,Mild,3.0,yfp
+2271__2271__2271,yfp_2271,Mild,3.0,yfp
+22__22__22_M_eye1,yfp_22,Mild,3.0,yfp
+22__22__22_M_eye10,yfp_22,Mild,3.0,yfp
+22__22__22_M_eye100,yfp_22,Mild,3.0,yfp
+22__22__22_M_eye102,yfp_22,Mild,3.0,yfp
+23__23__23_M_eye1,yfp_23,Mild,3.0,yfp
+23__23__23_M_eye10,yfp_23,Mild,3.0,yfp
+23__23__23_M_eye11,yfp_23,Mild,3.0,yfp
+23__23__23_M_eye12,yfp_23,Mild,3.0,yfp
+23__23__23_M_eyebrow1,yfp_23,Mild,3.0,yfp
+23__23__23_M_eyebrow2,yfp_23,Mild,3.0,yfp
+2491__2491__2491,yfp_2491,Mild,3.0,yfp
+24__24__24_Mi_eye1,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye10,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye11,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye12,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye13,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye2,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye3,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye4,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye5,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye6,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye7,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye8,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eye9,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eyebrow1,yfp_24,Mild,2.0,yfp
+24__24__24_Mi_eyebrow10,yfp_24,Mild,2.0,yfp
+2556__2556__2556,yfp_2556,Mild,3.0,yfp
+2611__2611__2611,yfp_2611,Mild,3.0,yfp
+2666__2666__2666,yfp_2666,Mild,3.0,yfp
+26__26__26_M_eyebrow1,yfp_26,Mild,3.0,yfp
+26__26__26_Mi_eye1,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye10,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye11,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye12,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye13,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye14,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye2,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye3,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye4,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye6,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye7,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye8,yfp_26,Mild,2.0,yfp
+26__26__26_Mi_eye9,yfp_26,Mild,2.0,yfp
+27__27__27_M.S_eye1,yfp_27,Mild,4.0,yfp
+27__27__27_M.S_eye10,yfp_27,Mild,4.0,yfp
+27__27__27_M.S_eye11,yfp_27,Mild,4.0,yfp
+27__27__27_M.S_eye12,yfp_27,Mild,4.0,yfp
+2826__2826__2826,yfp_2826,Mild,3.0,yfp
+2871__2871__2871,yfp_2871,Mild,3.0,yfp
+28__28__28_M_eye1,yfp_28,Mild,3.0,yfp
+28__28__28_M_eye10,yfp_28,Mild,3.0,yfp
+28__28__28_M_eye11,yfp_28,Mild,3.0,yfp
+28__28__28_M_eyebrow1,yfp_28,Mild,3.0,yfp
+29__29__29_M_eye1,yfp_29,Mild,3.0,yfp
+29__29__29_M_eye10,yfp_29,Mild,3.0,yfp
+29__29__29_M_eye11,yfp_29,Mild,3.0,yfp
+29__29__29_M_eyebrow1,yfp_29,Mild,3.0,yfp
+2__2__2_M_eye1,yfp_2,Mild,3.0,yfp
+2__2__2_M_eye10,yfp_2,Mild,3.0,yfp
+2__2__2_M_eye11,yfp_2,Mild,3.0,yfp
+30__30__30_M_eye1,yfp_30,Mild,3.0,yfp
+30__30__30_M_eye10,yfp_30,Mild,3.0,yfp
+30__30__30_M_eye11,yfp_30,Mild,3.0,yfp
+30__30__30_M_eye12,yfp_30,Mild,3.0,yfp
+30__30__30_M_eyebrow1,yfp_30,Mild,3.0,yfp
+3156__3156__3156,yfp_3156,Mild,3.0,yfp
+3186__3186__3186,yfp_3186,Mild,3.0,yfp
+3501__3501__3501,yfp_3501,Mild,3.0,yfp
+3561__3561__3561,yfp_3561,Mild,3.0,yfp
+3681__3681__3681,yfp_3681,Mild,3.0,yfp
+3731__3731__3731,yfp_3731,Mild,3.0,yfp
+3951__3951__3951,yfp_3951,Mild,3.0,yfp
+3__3__3_S_eye1,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye10,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye11,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye12,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye13,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye14,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye15,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye16,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye17,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye18,yfp_3,Severe,5.0,yfp
+3__3__3_S_eye19,yfp_3,Severe,5.0,yfp
+4016__4016__4016,yfp_4016,Mild,3.0,yfp
+4216__4216__4216,yfp_4216,Mild,3.0,yfp
+4351__4351__4351,yfp_4351,Mild,3.0,yfp
+4356__4356__4356,yfp_4356,Mild,3.0,yfp
+4__4__4_M.S_eye1,yfp_4,Mild,4.0,yfp
+4__4__4_M.S_eye10,yfp_4,Mild,4.0,yfp
+4__4__4_M.S_eye11,yfp_4,Mild,4.0,yfp
+4__4__4_M.S_eye12,yfp_4,Mild,4.0,yfp
+5__5__5_S_eye1,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye10,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye11,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye12,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye13,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye14,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye15,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye16,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye17,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye18,yfp_5,Severe,5.0,yfp
+5__5__5_S_eye19,yfp_5,Severe,5.0,yfp
+6__6__6_Mi_eye1,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye2,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye3,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye4,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye5,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye6,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye7,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye8,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eye9,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eyebrow1,yfp_6,Mild,2.0,yfp
+6__6__6_Mi_eyebrow2,yfp_6,Mild,2.0,yfp
+7__7__7_M_eyeb1,yfp_7,Mild,3.0,yfp
+7__7__7_M_eyeb10,yfp_7,Mild,3.0,yfp
+7__7__7_M_eyeb11,yfp_7,Mild,3.0,yfp
+7__7__7_M_eyeb12,yfp_7,Mild,3.0,yfp
+816__816__816,yfp_816,Mild,3.0,yfp
+81__81__81,yfp_81,Mild,3.0,yfp
+8__8__8_M.S_eye1,yfp_8,Mild,4.0,yfp
+8__8__8_M.S_eye10,yfp_8,Mild,4.0,yfp
+8__8__8_M.S_eye11,yfp_8,Mild,4.0,yfp
+8__8__8_M.S_eye12,yfp_8,Mild,4.0,yfp
+9__9__9_M_eye1,yfp_9,Mild,3.0,yfp
+9__9__9_M_eye10,yfp_9,Mild,3.0,yfp
+9__9__9_Mi_eye1,yfp_9,Mild,2.0,yfp
+9__9__9_Mi_eye2,yfp_9,Mild,2.0,yfp
+9__9__9_Mi_eyebrow1,yfp_9,Mild,2.0,yfp
+9__9__9_Mi_eyebrow10,yfp_9,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__cropped__cropped_26_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_24_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_26_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__noisy__noisy_6_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye15,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye16,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye17,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye18,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye19,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye20,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye21,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye22,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye23,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye24,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye25,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye26,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye27,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye28,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye29,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye30,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye31,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye32,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye33,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye34,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye35,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye36,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye37,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye38,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_1014_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_106_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_2026_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_24_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_26_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_36_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_524_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_526_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_56_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_6_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye15,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye16,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye17,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye18,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye19,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye20,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye21,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye22,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye23,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye24,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye25,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye26,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye27,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye28,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye29,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye30,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye31,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye32,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye33,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye34,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye35,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye36,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye37,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye38,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min1014_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min106_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min2026_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min36_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min524_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min526_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_min56_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus24_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__rotated__rotated_minus26_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_1024_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_106_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye15,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye16,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye17,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye18,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye19,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye20,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye21,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye22,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye23,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye24,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye25,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye26,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye27,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye28,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye29,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye30,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye31,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye32,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye33,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye34,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye35,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye36,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye37,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye38,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2014_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_2024_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_26_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_306_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_6_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min1024_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min106_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye15,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye16,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye17,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye18,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye19,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye20,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye21,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye22,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye23,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye24,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye25,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye26,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye27,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye28,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye29,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye30,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye31,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye32,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye33,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye34,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye35,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye36,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye37,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye38,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2014_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2024_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye10,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye11,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye12,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye13,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye14,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min2026_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min206_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye1,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye2,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye3,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye4,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye5,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye6,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye7,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye8,yfp_Eye,Mild,2.0,yfp
+Eye__Mild eye__translated__translated_min306_Mi_eye9,yfp_Eye,Mild,2.0,yfp
+Eye__Moderate eye__noisy__noisy_28_M_eye1,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__noisy__noisy_28_M_eye10,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__noisy__noisy_28_M_eye11,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__rotated__rotated_10_M_eye1,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__rotated__rotated_10_M_eye10,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__rotated__rotated_10_M_eye11,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__translated__translated_28_M_eye1,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__translated__translated_28_M_eye10,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate eye__translated__translated_28_M_eye11,yfp_Eye,Mild,3.0,yfp
+Eye__Moderate severe eye__cropped__cropped_16_M.S_eye1,yfp_Eye,Mild,4.0,yfp
+Eye__Moderate severe eye__cropped__cropped_16_M.S_eye10,yfp_Eye,Mild,4.0,yfp
+Eye__Moderate severe eye__cropped__cropped_16_M.S_eye11,yfp_Eye,Mild,4.0,yfp
+Eye__Moderate severe eye__rotated__rotated_15_M.S_eye1,yfp_Eye,Mild,4.0,yfp
+Eye__Moderate severe eye__rotated__rotated_15_M.S_eye10,yfp_Eye,Mild,4.0,yfp
+Eye__Moderate severe eye__rotated__rotated_15_M.S_eye11,yfp_Eye,Mild,4.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye1,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye10,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye11,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye12,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye13,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye14,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye15,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye16,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye17,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye18,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__cropped__cropped_3_S_eye19,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye1,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye10,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye11,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye12,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye13,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye14,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye15,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye16,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye17,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye18,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__noisy__noisy_3_S_eye19,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye1,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye10,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye11,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye12,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye13,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye14,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye15,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye16,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye17,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye18,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__rotated__rotated_3_S_eye19,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye10,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye11,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye12,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye13,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye14,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye15,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye16,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye17,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye18,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye19,yfp_Eye,Severe,5.0,yfp
+Eye__Severe eye__translated__translated_3_S_eye20,yfp_Eye,Severe,5.0,yfp
+Eyebrow__Mild eyebrow__cropped200__cropped200_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__cropped200__cropped200_9_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__cropped3__cropped3_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__cropped3__cropped3_10_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__cropped__cropped_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__cropped__cropped_10_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__noisy0.5__noisy0.5_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__noisy0.5__noisy0.5_10_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__noisy__noisy_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__noisy__noisy_10_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated-15__rotated-15_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated-15__rotated-15_10_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated-5__rotated-5_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated-5__rotated-5_9_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated15__rotated15_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated15__rotated15_9_Mi_eyebrow10,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__rotated5__rotated5_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__translated-20__translated-20_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__translated-5__translated-5_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__translated20__translated20_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__translated5__translated5_9_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Mild eyebrow__translated__translated_10_Mi_eyebrow1,yfp_Eyebrow,Mild,2.0,yfp
+Eyebrow__Moderate eyebrow__cropped10__cropped10_14_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__cropped15__cropped15_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__cropped2__cropped2_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__cropped__cropped_14_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__noisy__noisy_18dB_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__rotated-15__rotated-15_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__rotated-5__rotated-5_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__rotated15__rotated15_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__rotated5__rotated5_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__rotated__rotated_14_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__translated10__translated10_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp
+Eyebrow__Moderate eyebrow__translated__translated_16_M_eyebrow1,yfp_Eyebrow,Mild,3.0,yfp

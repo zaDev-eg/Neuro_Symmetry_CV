@@ -86,9 +86,20 @@ desktop.ini
 *.pickle
 *.h5
 *.onnx
+*.joblib
 checkpoints/
 wandb/
 mlruns/
+
+# ==============================
+# Large datasets and generated caches
+# ==============================
+data/palsynet/
+data/images/
+data/videos/
+outputs/*/landmarks/
+outputs/*/heatmaps/
+outputs/yfp/
 
 # ==============================
 # Temporary Files

@@ -1,10 +1,12 @@
-
 import uuid
 from datetime import datetime, timezone
 
-from sqlalchemy import Column
-from sqlalchemy.dialects import postgresql as pg
-from sqlmodel import SQLModel, Field
+from sqlalchemy import Column, DateTime, String, Uuid
+from sqlmodel import Field, SQLModel
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
 
 
 class UserModel(SQLModel, table=True):
@@ -12,12 +14,12 @@ class UserModel(SQLModel, table=True):
     __tablename__ = "users"
 
     user_id: uuid.UUID = Field(
+        default_factory=uuid.uuid4,
         sa_column=Column(
-            pg.UUID,
+            Uuid(as_uuid=True),
             primary_key=True,
             nullable=False,
-            default=uuid.uuid4,
-        )
+        ),
     )
 
     username: str = Field(
@@ -35,31 +37,32 @@ class UserModel(SQLModel, table=True):
     )
 
     is_verified: bool = Field(
-        default=False,
+        default=True,
         nullable=False,
     )
 
     role: str = Field(
+        default="admin",
         sa_column=Column(
-            pg.VARCHAR,
+            String(20),
             nullable=False,
-            server_default="user",
-        )
+            server_default="admin",
+        ),
     )
 
     created_at: datetime = Field(
-        default_factory=lambda: datetime.now(timezone.utc),
+        default_factory=_now,
         sa_column=Column(
-            pg.TIMESTAMP(timezone=True),
+            DateTime(timezone=True),
             nullable=False,
         ),
     )
 
     updated_at: datetime = Field(
-        default_factory=lambda: datetime.now(timezone.utc),
+        default_factory=_now,
         sa_column=Column(
-            pg.TIMESTAMP(timezone=True),
+            DateTime(timezone=True),
             nullable=False,
-            onupdate=lambda: datetime.now(timezone.utc),
+            onupdate=_now,
         ),
     )

@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 
 # Create Celery instance and connect it to Redis
 c_app = Celery(
-    "Hand_Drawn_animation",
+    "Neuro_Symmetry_CV",
     broker=redis_settings.REDIS_URL,
 )
 

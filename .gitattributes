@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=crlf
+*.js text eol=crlf
+*.html text eol=crlf
+*.css text eol=crlf
+*.json text eol=crlf
+*.csv text eol=crlf
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.bmp binary
+*.joblib binary
+*.task binary

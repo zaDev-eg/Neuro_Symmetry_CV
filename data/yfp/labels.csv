@@ -1,0 +1,178 @@
+name,patient,region,grade,label
+10__10_M_eye1,10,Eye,Moderate eye,Mild
+10__10_Mi_eyebrow1,10,Eyebrow,Mild eyebrow,Mild
+10__10_Mi_eyebrow10,10,Eyebrow,Mild eyebrow,Mild
+1276__1276,1276,Eye,Moderate eye,Mild
+1336__1336,1336,Eye,Moderate eye,Mild
+14__14_M_eye1,14,Eye,Moderate eye,Mild
+14__14_M_eyebrow1,14,Eyebrow,Moderate eyebrow,Severe
+14__14_M_eyebrow10,14,Eyebrow,Moderate eyebrow,Severe
+14__14_Mi_eye1,14,Eye,Mild eye,Mild
+14__14_Mi_eye10,14,Eye,Mild eye,Mild
+14__14_Mi_eye11,14,Eye,Mild eye,Mild
+14__14_Mi_eye12,14,Eye,Mild eye,Mild
+1551__1551,1551,Eye,Moderate eye,Mild
+156__156,156,Eye,Moderate eye,Mild
+15__15_M.S_eye1,15,Eye,Moderate severe eye,Severe
+15__15_M.S_eye10,15,Eye,Moderate severe eye,Severe
+15__15_M.S_eye11,15,Eye,Moderate severe eye,Severe
+15__15_M.S_eye12,15,Eye,Moderate severe eye,Severe
+15__15_M_eyebrow1,15,Eyebrow,Moderate eyebrow,Severe
+15__15_M_eyebrow10,15,Eyebrow,Moderate eyebrow,Severe
+1651__1651,1651,Eye,Moderate eye,Mild
+16__16_M.S_eye1,16,Eye,Moderate severe eye,Severe
+16__16_M.S_eye10,16,Eye,Moderate severe eye,Severe
+16__16_M.S_eye11,16,Eye,Moderate severe eye,Severe
+16__16_M.S_eye12,16,Eye,Moderate severe eye,Severe
+16__16_M_eyebrow1,16,Eyebrow,Moderate eyebrow,Severe
+16__16_M_eyebrow10,16,Eyebrow,Moderate eyebrow,Severe
+17__17_M_eye1,17,Eye,Moderate eye,Mild
+17__17_M_eyebrow1,17,Eyebrow,Moderate eyebrow,Severe
+17__17_M_eyebrow10,17,Eyebrow,Moderate eyebrow,Severe
+1836__1836,1836,Eye,Moderate eye,Mild
+1841__1841,1841,Eye,Moderate eye,Mild
+1846__1846,1846,Eye,Moderate eye,Mild
+1851__1851,1851,Eye,Moderate eye,Mild
+1856__1856,1856,Eye,Moderate eye,Mild
+1861__1861,1861,Eye,Moderate eye,Mild
+1866__1866,1866,Eye,Moderate eye,Mild
+1871__1871,1871,Eye,Moderate eye,Mild
+1876__1876,1876,Eye,Moderate eye,Mild
+1881__1881,1881,Eye,Moderate eye,Mild
+1886__1886,1886,Eye,Moderate eye,Mild
+1891__1891,1891,Eye,Moderate eye,Mild
+1896__1896,1896,Eye,Moderate eye,Mild
+18__18_M.S_eye1,18,Eye,Moderate severe eye,Severe
+18__18_M.S_eye100,18,Eye,Moderate severe eye,Severe
+18__18_M.S_eye101,18,Eye,Moderate severe eye,Severe
+1901__1901,1901,Eye,Moderate eye,Mild
+1906__1906,1906,Eye,Moderate eye,Mild
+1911__1911,1911,Eye,Moderate eye,Mild
+1916__1916,1916,Eye,Moderate eye,Mild
+1986__1986,1986,Eye,Moderate eye,Mild
+1__1_M_eye1,1,Eye,Moderate eye,Mild
+1__1_M_eyebrow1,1,Eyebrow,Moderate eyebrow,Severe
+1__1_M_eyebrow10,1,Eyebrow,Moderate eyebrow,Severe
+2056__2056,2056,Eye,Moderate eye,Mild
+20__20_M_eye1,20,Eye,Moderate eye,Mild
+20__20_M_eyebrow1,20,Eyebrow,Moderate eyebrow,Severe
+20__20_M_eyebrow10,20,Eyebrow,Moderate eyebrow,Severe
+221__221,221,Eye,Moderate eye,Mild
+23__23_M_eyebrow1,23,Eyebrow,Moderate eyebrow,Severe
+23__23_M_eyebrow2,23,Eyebrow,Moderate eyebrow,Severe
+24__24_Mi_eye1,24,Eye,Mild eye,Mild
+24__24_Mi_eye10,24,Eye,Mild eye,Mild
+24__24_Mi_eye11,24,Eye,Mild eye,Mild
+24__24_Mi_eye12,24,Eye,Mild eye,Mild
+24__24_Mi_eyebrow1,24,Eyebrow,Mild eyebrow,Mild
+24__24_Mi_eyebrow10,24,Eyebrow,Mild eyebrow,Mild
+26__26_M_eyebrow1,26,Eyebrow,Moderate eyebrow,Severe
+26__26_Mi_eye1,26,Eye,Mild eye,Mild
+26__26_Mi_eye10,26,Eye,Mild eye,Mild
+26__26_Mi_eye11,26,Eye,Mild eye,Mild
+26__26_Mi_eye12,26,Eye,Mild eye,Mild
+27__27_M.S_eye1,27,Eye,Moderate severe eye,Severe
+27__27_M.S_eye11,27,Eye,Moderate severe eye,Severe
+27__27_M.S_eye12,27,Eye,Moderate severe eye,Severe
+28__28_M_eyebrow1,28,Eyebrow,Moderate eyebrow,Severe
+29__29_M_eyebrow1,29,Eyebrow,Moderate eyebrow,Severe
+30__30_M_eyebrow1,30,Eyebrow,Moderate eyebrow,Severe
+3__3_S_eye1,3,Eye,Severe eye,Severe
+3__3_S_eye10,3,Eye,Severe eye,Severe
+3__3_S_eye11,3,Eye,Severe eye,Severe
+3__3_S_eye12,3,Eye,Severe eye,Severe
+3__3_S_eye13,3,Eye,Severe eye,Severe
+4__4_M.S_eye1,4,Eye,Moderate severe eye,Severe
+4__4_M.S_eye10,4,Eye,Moderate severe eye,Severe
+4__4_M.S_eye11,4,Eye,Moderate severe eye,Severe
+4__4_M.S_eye12,4,Eye,Moderate severe eye,Severe
+5__5_S_eye1,5,Eye,Severe eye,Severe
+5__5_S_eye10,5,Eye,Severe eye,Severe
+5__5_S_eye11,5,Eye,Severe eye,Severe
+5__5_S_eye12,5,Eye,Severe eye,Severe
+5__5_S_eye13,5,Eye,Severe eye,Severe
+6__6_Mi_eye1,6,Eye,Mild eye,Mild
+6__6_Mi_eye2,6,Eye,Mild eye,Mild
+6__6_Mi_eye3,6,Eye,Mild eye,Mild
+6__6_Mi_eye4,6,Eye,Mild eye,Mild
+6__6_Mi_eyebrow1,6,Eyebrow,Mild eyebrow,Mild
+6__6_Mi_eyebrow2,6,Eyebrow,Mild eyebrow,Mild
+8__8_M.S_eye1,8,Eye,Moderate severe eye,Severe
+8__8_M.S_eye10,8,Eye,Moderate severe eye,Severe
+8__8_M.S_eye11,8,Eye,Moderate severe eye,Severe
+8__8_M.S_eye12,8,Eye,Moderate severe eye,Severe
+9__9_Mi_eye1,9,Eye,Mild eye,Mild
+9__9_Mi_eye2,9,Eye,Mild eye,Mild
+9__9_Mi_eyebrow1,9,Eyebrow,Mild eyebrow,Mild
+9__9_Mi_eyebrow10,9,Eyebrow,Mild eyebrow,Mild
+cropped10__cropped10_14_M_eyebrow1,cropped10,Eyebrow,Moderate eyebrow,Severe
+cropped15__cropped15_16_M_eyebrow1,cropped15,Eyebrow,Moderate eyebrow,Severe
+cropped200__cropped200_9_Mi_eyebrow1,cropped200,Eyebrow,Mild eyebrow,Mild
+cropped200__cropped200_9_Mi_eyebrow10,cropped200,Eyebrow,Mild eyebrow,Mild
+cropped2__cropped2_16_M_eyebrow1,cropped2,Eyebrow,Moderate eyebrow,Severe
+cropped3__cropped3_10_Mi_eyebrow1,cropped3,Eyebrow,Mild eyebrow,Mild
+cropped3__cropped3_10_Mi_eyebrow10,cropped3,Eyebrow,Mild eyebrow,Mild
+cropped__cropped_10_Mi_eyebrow1,cropped,Eyebrow,Mild eyebrow,Mild
+cropped__cropped_10_Mi_eyebrow10,cropped,Eyebrow,Mild eyebrow,Mild
+cropped__cropped_14_M_eyebrow1,cropped,Eyebrow,Moderate eyebrow,Severe
+cropped__cropped_16_M.S_eye1,cropped,Eye,Moderate severe eye,Severe
+cropped__cropped_16_M.S_eye10,cropped,Eye,Moderate severe eye,Severe
+cropped__cropped_16_M.S_eye11,cropped,Eye,Moderate severe eye,Severe
+cropped__cropped_26_Mi_eye1,cropped,Eye,Mild eye,Mild
+cropped__cropped_26_Mi_eye10,cropped,Eye,Mild eye,Mild
+cropped__cropped_26_Mi_eye11,cropped,Eye,Mild eye,Mild
+cropped__cropped_3_S_eye1,cropped,Eye,Severe eye,Severe
+cropped__cropped_3_S_eye10,cropped,Eye,Severe eye,Severe
+cropped__cropped_3_S_eye11,cropped,Eye,Severe eye,Severe
+cropped__cropped_3_S_eye12,cropped,Eye,Severe eye,Severe
+cropped__cropped_3_S_eye13,cropped,Eye,Severe eye,Severe
+noisy0.5__noisy0.5_10_Mi_eyebrow1,noisy0.5,Eyebrow,Mild eyebrow,Mild
+noisy0.5__noisy0.5_10_Mi_eyebrow10,noisy0.5,Eyebrow,Mild eyebrow,Mild
+noisy__noisy_10_Mi_eyebrow1,noisy,Eyebrow,Mild eyebrow,Mild
+noisy__noisy_10_Mi_eyebrow10,noisy,Eyebrow,Mild eyebrow,Mild
+noisy__noisy_18dB_16_M_eyebrow1,noisy,Eyebrow,Moderate eyebrow,Severe
+noisy__noisy_24_Mi_eye1,noisy,Eye,Mild eye,Mild
+noisy__noisy_24_Mi_eye10,noisy,Eye,Mild eye,Mild
+noisy__noisy_24_Mi_eye11,noisy,Eye,Mild eye,Mild
+noisy__noisy_3_S_eye1,noisy,Eye,Severe eye,Severe
+noisy__noisy_3_S_eye10,noisy,Eye,Severe eye,Severe
+noisy__noisy_3_S_eye11,noisy,Eye,Severe eye,Severe
+noisy__noisy_3_S_eye12,noisy,Eye,Severe eye,Severe
+noisy__noisy_3_S_eye13,noisy,Eye,Severe eye,Severe
+rotated-15__rotated-15_10_Mi_eyebrow1,rotated-15,Eyebrow,Mild eyebrow,Mild
+rotated-15__rotated-15_10_Mi_eyebrow10,rotated-15,Eyebrow,Mild eyebrow,Mild
+rotated-15__rotated-15_16_M_eyebrow1,rotated-15,Eyebrow,Moderate eyebrow,Severe
+rotated-5__rotated-5_16_M_eyebrow1,rotated-5,Eyebrow,Moderate eyebrow,Severe
+rotated-5__rotated-5_9_Mi_eyebrow1,rotated-5,Eyebrow,Mild eyebrow,Mild
+rotated-5__rotated-5_9_Mi_eyebrow10,rotated-5,Eyebrow,Mild eyebrow,Mild
+rotated15__rotated15_16_M_eyebrow1,rotated15,Eyebrow,Moderate eyebrow,Severe
+rotated15__rotated15_9_Mi_eyebrow1,rotated15,Eyebrow,Mild eyebrow,Mild
+rotated15__rotated15_9_Mi_eyebrow10,rotated15,Eyebrow,Mild eyebrow,Mild
+rotated5__rotated5_16_M_eyebrow1,rotated5,Eyebrow,Moderate eyebrow,Severe
+rotated5__rotated5_9_Mi_eyebrow1,rotated5,Eyebrow,Mild eyebrow,Mild
+rotated__rotated_1014_Mi_eye1,rotated,Eye,Mild eye,Mild
+rotated__rotated_1014_Mi_eye10,rotated,Eye,Mild eye,Mild
+rotated__rotated_1014_Mi_eye11,rotated,Eye,Mild eye,Mild
+rotated__rotated_14_M_eyebrow1,rotated,Eyebrow,Moderate eyebrow,Severe
+rotated__rotated_15_M.S_eye1,rotated,Eye,Moderate severe eye,Severe
+rotated__rotated_15_M.S_eye11,rotated,Eye,Moderate severe eye,Severe
+rotated__rotated_3_S_eye1,rotated,Eye,Severe eye,Severe
+rotated__rotated_3_S_eye10,rotated,Eye,Severe eye,Severe
+rotated__rotated_3_S_eye11,rotated,Eye,Severe eye,Severe
+rotated__rotated_3_S_eye12,rotated,Eye,Severe eye,Severe
+rotated__rotated_3_S_eye13,rotated,Eye,Severe eye,Severe
+translated-20__translated-20_9_Mi_eyebrow1,translated-20,Eyebrow,Mild eyebrow,Mild
+translated-5__translated-5_9_Mi_eyebrow1,translated-5,Eyebrow,Mild eyebrow,Mild
+translated10__translated10_16_M_eyebrow1,translated10,Eyebrow,Moderate eyebrow,Severe
+translated20__translated20_9_Mi_eyebrow1,translated20,Eyebrow,Mild eyebrow,Mild
+translated5__translated5_9_Mi_eyebrow1,translated5,Eyebrow,Mild eyebrow,Mild
+translated__translated_1024_Mi_eye1,translated,Eye,Mild eye,Mild
+translated__translated_1024_Mi_eye10,translated,Eye,Mild eye,Mild
+translated__translated_1024_Mi_eye11,translated,Eye,Mild eye,Mild
+translated__translated_10_Mi_eyebrow1,translated,Eyebrow,Mild eyebrow,Mild
+translated__translated_16_M_eyebrow1,translated,Eyebrow,Moderate eyebrow,Severe
+translated__translated_3_S_eye10,translated,Eye,Severe eye,Severe
+translated__translated_3_S_eye11,translated,Eye,Severe eye,Severe
+translated__translated_3_S_eye12,translated,Eye,Severe eye,Severe
+translated__translated_3_S_eye13,translated,Eye,Severe eye,Severe
+translated__translated_3_S_eye14,translated,Eye,Severe eye,Severe

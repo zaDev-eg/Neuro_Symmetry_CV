@@ -13,6 +13,7 @@ from ..database.db_connection import get_session
 from ..database.redis_connection import check_blocklist
 from ..services.user_crud_logic import UserService
 from ..models.user_model import UserModel
+from .config import doctor_settings
 
 from .authontication import varify_access_token
 
@@ -117,6 +118,19 @@ async def get_current_user(
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="User associated with token no longer exists",
+        )
+
+    if not user.is_verified:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="الحساب غير مفعّل",
+        )
+
+    allowed_email = doctor_settings.DOCTOR_EMAIL.strip().lower()
+    if user.email.strip().lower() != allowed_email:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="غير مصرح لك بالوصول. هذا النظام مخصص لطبيب واحد فقط.",
         )
 
     return user
